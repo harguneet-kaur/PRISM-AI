@@ -198,28 +198,3 @@ prism-ai-studio/
 | **Zero-Cost Local Acceleration** | ✅ Completed | `backend/local_editor.py` providing instant offline image filters |
 
 ---
-
-## 🚢 Deployment Guide
-
-### Deploying to Streamlit Community Cloud
-1. Push this repository to GitHub.
-2. Sign in to [Streamlit Community Cloud](https://share.streamlit.io/).
-3. Select your repository, branch `main`, and main file `app.py`.
-4. In Advanced Settings, add your `OPENAI_API_KEY` and/or `GEMINI_API_KEY` under Secrets.
-5. Click **Deploy**.
-
-### Deploying to Hugging Face Spaces
-1. Create a new Space with the **Streamlit** SDK.
-2. Push repository code to the Hugging Face Space repository.
-3. Configure repository Secrets for API keys.
-
----
-
-## 👥 Authors & Collaborative Team
-
-**PRISM AI** is developed and maintained as a joint collaborative project by the founding development team.
-
----
-
-## 📄 License
-This project is licensed under the MIT License — see the [LICENSE](LICENSE) file for details.
